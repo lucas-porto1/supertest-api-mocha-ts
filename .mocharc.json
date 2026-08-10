@@ -1,0 +1,9 @@
+{
+  "spec": ["tests/**/*.spec.ts"],
+  "extension": ["ts"],
+  "timeout": 10000,
+  "slow": 1000,
+  "reporter": "spec",
+  "checkLeaks": true,
+  "posixExitCodes": true
+}
