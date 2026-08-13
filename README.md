@@ -1,4 +1,4 @@
-# Supertest TypeScript API Reference
+# Supertest API with Mocha — TypeScript Reference
 
 A TypeScript reference architecture for API test automation with Supertest, Mocha, Chai, Joi, reusable endpoint modules, response contract validation, static type checking, and CI execution.
 
@@ -23,8 +23,8 @@ The repository includes an `.nvmrc` file so compatible version managers such as 
 ## Getting started
 
 ```bash
-git clone https://github.com/lucas-porto1/supertest-api-ts.git
-cd supertest-api-ts
+git clone https://github.com/lucas-porto1/supertest-api-mocha-ts.git
+cd supertest-api-mocha-ts
 npm ci
 ```
 

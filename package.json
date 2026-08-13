@@ -1,5 +1,5 @@
 {
-  "name": "supertest-api-ts",
+  "name": "supertest-api-mocha-ts",
   "version": "1.0.0",
   "type": "module",
   "private": true,
