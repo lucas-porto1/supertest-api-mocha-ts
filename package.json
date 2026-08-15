@@ -8,6 +8,7 @@
   },
   "scripts": {
     "test": "tsx ./node_modules/mocha/bin/mocha.js",
+    "test:report": "tsx ./node_modules/mocha/bin/mocha.js --reporter mochawesome --reporter-option reportDir=reports,reportFilename=index,overwrite=true,html=true,json=false,inline=true",
     "test:watch": "tsx watch ./node_modules/mocha/bin/mocha.js",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
@@ -36,6 +37,7 @@
     "globals": "^17.9.0",
     "joi": "^18.2.3",
     "mocha": "^11.8.0",
+    "mochawesome": "^8.0.1",
     "prettier": "^3.9.6",
     "supertest": "^7.2.2",
     "tsx": "^4.23.11",
